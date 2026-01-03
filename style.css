@@ -28,7 +28,9 @@ body {
   display: grid;
   justify-content: center;
   align-items: center;
+  grid-template-rows: auto 1fr auto;
 }
+
 .card {
   background-color: var(--grey-800);
   color: var(--white);
@@ -76,4 +78,18 @@ body {
 .card ul li a:hover {
   background-color: var(--primary-green);
   color: var(--grey-800);
+}
+
+footer {
+  min-height: 2.75rem;
+}
+
+.attribution {
+  font-size: 0.75rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--white);
+  margin: 0;
+  padding: 0;
 }
