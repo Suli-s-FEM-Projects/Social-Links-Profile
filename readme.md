@@ -1,4 +1,4 @@
-# Social Link Profile
+# 👤 Social Link Profile
 
 A responsive **Social Link Profile** built with **HTML** and **CSS**. Displays Social Profile in a visually appealing card layout with clean typography and modern color accents. (Frontend Mentor Challenge)
 
